@@ -4,8 +4,8 @@ Selamat datang di repository dokumentasi tugas mata kuliah Multimedia.
 
 ## 👩🏻‍🎓 Identitas Mahasiswa
 - Nama: Yusri Yani Prinawati
-- NIM: 093
-- Kelas: 2024B
+- NIM: 1412240093
+- Kelas: 2024 | B
 - Program Studi: S1 Teknik Informatika
 
 ## 📂 Daftar Tugas
